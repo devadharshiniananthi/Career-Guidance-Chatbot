@@ -1,0 +1,26 @@
+[
+  {
+    "career": "Software Developer",
+    "skills": ["Python", "Java", "React", "SQL"],
+    "salary": "₹4–12 LPA",
+    "description": "Develops web, mobile and desktop applications."
+  },
+  {
+    "career": "Data Scientist",
+    "skills": ["Python", "Machine Learning", "Statistics", "SQL"],
+    "salary": "₹6–20 LPA",
+    "description": "Builds AI models and analyzes business data."
+  },
+  {
+    "career": "AI Engineer",
+    "skills": ["Python", "Deep Learning", "TensorFlow", "PyTorch"],
+    "salary": "₹8–25 LPA",
+    "description": "Develops Artificial Intelligence applications."
+  },
+  {
+    "career": "Cyber Security Analyst",
+    "skills": ["Networking", "Linux", "Ethical Hacking"],
+    "salary": "₹5–18 LPA",
+    "description": "Protects organizations from cyber threats."
+  }
+]

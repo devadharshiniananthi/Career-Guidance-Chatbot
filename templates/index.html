@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance Chatbot</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= Sidebar ================= -->
+
+    <div class="sidebar">
+
+        <div class="sidebar-top">
+
+            <button class="new-chat" onclick="clearChat()">
+                <span class="plus">+</span>
+                <span>New Chat</span>
+            </button>
+
+            <div class="sidebar-menu">
+
+                <h3>Recent Searches</h3>
+
+                <div id="recent-list"></div>
+
+            </div>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <div class="profile">
+
+                <img src="{{ url_for('static', filename='images/chatbot.png') }}" alt="AI">
+
+                <div class="profile-text">
+                    <strong>Career Guidance AI</strong><br>
+                    <span>AI Assistant</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ================= Chat Area ================= -->
+
+    <div class="chat-area">
+
+        <!-- Header -->
+
+        <div class="header">
+
+            <h1 class="career-title">
+                Career Guidance Chatbot
+            </h1>
+
+        </div>
+
+        <!-- Chat Messages -->
+
+        <div id="chat-box" class="chat-box">
+
+            <div class="welcome-box">
+
+                <img
+                    src="{{ url_for('static', filename='images/chatbot.png') }}"
+                    class="welcome-image"
+                    alt="Bot">
+
+                <div class="welcome-content">
+
+                    <h2>👋 Welcome!</h2>
+
+                   
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Input -->
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Ask anything about your career..."
+                autocomplete="off"
+                onkeypress="if(event.key==='Enter'){sendMessage();}">
+
+            <button
+                class="send-btn"
+                onclick="sendMessage()">
+
+                Send
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
